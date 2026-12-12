@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+out/
+target/
+
+# Compiled Java & Package Outputs
+*.class
+*.jar
+*.war
+*.ear
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS, Shortcuts & Archives
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+*.zip
+*.log
